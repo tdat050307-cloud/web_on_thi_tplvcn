@@ -74,7 +74,7 @@ const btn=(act,text,cls='',off=false)=>`<button class="${cls}" data-a="${act}" $
 function render(dir){
  clearInterval(timer);
  if(view==='home'){
-  app.innerHTML=`<h1>🎄 Ôn thi mùa Giáng sinh</h1><p class="sub">Tác phong làm việc chuyên nghiệp</p><div class="card c in">
+  app.innerHTML=`<h1>🎄 Ôn thi mùa Giáng sinh cùng tdat</h1><p class="sub">Tác phong làm việc chuyên nghiệp</p><div class="card c in">
   <h2>Bạn muốn ôn phần nào?</h2><div class="row">${btn('all','🎁 Tất cả '+Q.length+' câu','p')}${btn('th','📘 36 câu lý thuyết')}${btn('ex','📝 28 câu đề mẫu')}</div>
   <label><input type="checkbox" id="sq" ${DB.sq?'checked':''}> Trộn câu hỏi</label><label><input type="checkbox" id="so" ${DB.so?'checked':''}> Trộn đáp án</label>
   <div class="row">${DB.run?btn('resume','⏯️ Làm tiếp bài dang dở'):''}${DB.wrong&&DB.wrong.length?btn('old','❄️ Ôn '+DB.wrong.length+' câu từng sai'):''}${btn('study','📖 Ôn tập đáp án')}${btn('essay','📜 Tự luận và tình huống','p')}${btn('snd',sound?'🔔 Âm thanh bật':'🔕 Âm thanh tắt')}</div>
